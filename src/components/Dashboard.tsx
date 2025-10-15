@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Activity, Zap, DollarSign, Thermometer, AlertTriangle, TrendingUp } from 'lucide-react';
+import { Activity, Zap, DollarSign, Thermometer, TrendingUp } from 'lucide-react';
 import { fleetManager } from '../services/fleetManager';
 import { aiPredictionService } from '../services/aiPredictionService';
 import { alertService } from '../services/alertService';

@@ -1,4 +1,4 @@
-import { MiningRig, FleetStats, GPU } from '../types/mining';
+import { MiningRig, FleetStats } from '../types/mining';
 import { miningPoolAPI } from './miningPoolAPI';
 import { alertService } from './alertService';
 
