@@ -1,4 +1,4 @@
-import { MiningRig, MiningPool } from '../types/mining';
+import { MiningRig } from '../types/mining';
 
 class MiningPoolAPI {
   private apiKeys: Map<string, string> = new Map();
@@ -16,7 +16,7 @@ class MiningPoolAPI {
     this.apiKeys.set(pool, apiKey);
   }
 
-  async getPoolStats(poolId: string): Promise<any> {
+  async getPoolStats(poolId: string): Promise<unknown> {
     const baseUrl = this.baseUrls.get(poolId);
     if (!baseUrl) throw new Error(`Unsupported pool: ${poolId}`);
 
@@ -29,7 +29,7 @@ class MiningPoolAPI {
     }
   }
 
-  async getMinerStats(poolId: string, minerAddress: string): Promise<any> {
+  async getMinerStats(poolId: string, minerAddress: string): Promise<unknown> {
     const baseUrl = this.baseUrls.get(poolId);
     const apiKey = this.apiKeys.get(poolId);
     
@@ -52,7 +52,7 @@ class MiningPoolAPI {
     }
   }
 
-  async getPayouts(poolId: string, minerAddress: string): Promise<any> {
+  async getPayouts(poolId: string, minerAddress: string): Promise<unknown> {
     const baseUrl = this.baseUrls.get(poolId);
     const apiKey = this.apiKeys.get(poolId);
     
@@ -77,6 +77,8 @@ class MiningPoolAPI {
 
   // Simulate real-time data for demo purposes
   async simulateRigData(rigId: string): Promise<Partial<MiningRig>> {
+    // Mark parameter as used for linting
+    void rigId;
     // Simulate API call delay
     await new Promise(resolve => setTimeout(resolve, 100 + Math.random() * 200));
     

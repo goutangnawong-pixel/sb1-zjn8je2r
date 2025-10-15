@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { TrendingUp, TrendingDown, Minus, Brain, DollarSign, Clock } from 'lucide-react';
+import { TrendingUp, TrendingDown, Minus, Brain } from 'lucide-react';
 import { MarketPrediction } from '../types/mining';
 import { aiPredictionService } from '../services/aiPredictionService';
 

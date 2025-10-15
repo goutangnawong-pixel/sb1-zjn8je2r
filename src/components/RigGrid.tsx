@@ -79,7 +79,7 @@ const RigGrid: React.FC = () => {
         <div className="mt-4 bg-gray-50 rounded-lg p-3">
           <div className="text-xs text-gray-500 mb-2">GPU Overview</div>
           <div className="space-y-1">
-            {rig.gpus.slice(0, 2).map((gpu, index) => (
+            {rig.gpus.slice(0, 2).map((gpu) => (
               <div key={gpu.id} className="flex justify-between text-sm">
                 <span>{gpu.model}</span>
                 <span className="text-gray-600">{gpu.hashrate.toFixed(1)} MH/s</span>

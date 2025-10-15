@@ -1,7 +1,6 @@
 import { MarketPrediction } from '../types/mining';
 
 class AIPredictionService {
-  private models: Map<string, any> = new Map();
   private marketData: Map<string, number[]> = new Map();
 
   constructor() {
